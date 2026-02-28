@@ -1,0 +1,1 @@
+& 'C:\Users\Sharanagata C\BIA\Classes\Class 32 - Building a Real-Life Chatbot with Gradio\Agentic RAG\.conda\python.exe' -m streamlit run app.py
